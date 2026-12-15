@@ -1,0 +1,17 @@
+{
+  "name": "lightwell-pulp-demo-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "REST JSON facade for Lightwell public-lightwell-demo pulp-content + Lightwell OpenAPI catalog",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
